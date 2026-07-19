@@ -1,0 +1,18 @@
+# Maven
+target/
+
+# IntelliJ
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# Maven Wrapper JAR (keep wrapper scripts)
+!.mvn/wrapper/maven-wrapper.jar
